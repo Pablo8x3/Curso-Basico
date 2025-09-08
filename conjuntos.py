@@ -7,6 +7,7 @@ conjunto2 = {1,3,7}
 #resultado = conjunto2.issubset(conjunto1)  
 resultado = conjunto2 <= conjunto1
 
+print("resultado:", resultado  )
 
 
 # Verifica si conjunto2 es un superconjunto de conjunto1
